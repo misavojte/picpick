@@ -1,0 +1,8 @@
+node_modules
+/build
+/.svelte-kit
+.env
+package-lock.json
+static
+transformations
+src/lib/config/*.ts

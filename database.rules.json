@@ -1,0 +1,12 @@
+{
+	"rules": {
+		".read": false,
+		".write": false,
+		"events": {
+			"$id": { ".write": "auth != null && !data.exists()" }
+		},
+		"scores": {
+			"$id": { ".write": "auth != null && !data.exists()" }
+		}
+	}
+}
