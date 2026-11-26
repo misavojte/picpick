@@ -146,5 +146,5 @@ transformations/     Excel sources, generator and statistics notebooks
 
 ## License
 
-The source code is released under the [MIT License](LICENSE) © Michaela Vojtechovska. The images
+The source code is released under the [MIT License](LICENSE) © Michaela Vojtechovska and Markéta Muczková. The images
 and logo are not covered by this license; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

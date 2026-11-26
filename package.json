@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"description": "Web experiment on subjective ideas of religious concepts: participants pick one AI-generated image out of twelve in each of 22 compositions.",
 	"license": "MIT",
-	"author": "Michaela Vojtechovska",
+	"author": "Michaela Vojtechovska, Markéta Muczková",
 	"private": true,
 	"type": "module",
 	"scripts": {
